@@ -6,7 +6,7 @@
 >     - Direct link to **[latest FlowTube Windows installer on itch.io](https://fk-software.itch.io/flowtube/purchase)** (`https://fk-software.itch.io/flowtube/purchase`).
 > - **Download via the itch Desktop App:**
 >     - Install the [itch Desktop App](https://itch.io/app)(`https://itch.io/app`).
->     - Search for **FlowTube** (by fk_software) inside the app and click **Install** (installs `flowtube-windows.zip`).
+>     - Search for **FlowTube** inside the app, open **FlowTube (by fk_software)** and click **Install** (installs `flowtube-windows.zip`).
 > - **Watch Trailer:** **[FlowTube Video Overview on Vimeo](https://vimeo.com/1149476776?fl=pl&fe=sh)**(`https://vimeo.com/1149476776?fl=pl&fe=sh`)
 > - **Release Notes:** View full version history in [`CHANGELOG.md`](CHANGELOG.md).
 
