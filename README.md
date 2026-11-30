@@ -1,6 +1,6 @@
 # FlowTube
 
-**FlowTube** is a Windows **freeware** desktop application that helps you browse YouTube using a controlled browser window, automatically detect and extract metadata from videos you open, and convert audio into trimmed, properly tagged, and artwork-embedded audio files.
+**FlowTube** is a Windows **freeware** desktop application that helps you browse YouTube using a controlled browser window, automatically detect and extract metadata from videos you open, and **convert audio into trimmed, properly tagged, and artwork-embedded audio files**.
 
 > - **Download installer from **[FlowTube Webpage on itch.io](https://fk-software.itch.io/flowtube)**(`https://fk-software.itch.io/flowtube`):**
 >     - Direct link to **[latest FlowTube Windows installer on itch.io](https://fk-software.itch.io/flowtube/purchase)** (`https://fk-software.itch.io/flowtube/purchase`).
